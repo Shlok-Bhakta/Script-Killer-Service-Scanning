@@ -32,6 +32,8 @@ func New(targetPath string) *MCPServer {
 			tools.NewGosecTool(),
 			tools.NewOSVScannerTool(),
 			tools.NewGrypeTool(),
+			tools.NewBanditPyTool(),
+			tools.NewGitleaksTool(),
 		},
 	}
 
